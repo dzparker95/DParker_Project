@@ -1,4 +1,4 @@
-"""Version 1 CLI for the Electric Vehicle Charging Station Locator.
+"""Version 2 Streamlit application for the Electric Vehicle Charging Station Locator.
 
 The program uses the ArcGIS Alternative Fueling Stations Feature Service
 as its live data source. If the live service cannot be reached, it falls
@@ -19,7 +19,7 @@ ARCGIS_QUERY_URL = (
 )
 
 
-# These are the ArcGIS fields used by Version 1.
+# These are the ArcGIS fields used by the application.
 ARCGIS_FIELDS = ",".join(
     [
         "id",
@@ -369,7 +369,7 @@ def main():
     connector_options = {
         "Any": None,
         "CCS": "J1772COMBO",
-        "NACS": "TESTLA",
+        "NACS": "TESLA",
         "J1772": "J1772",
         "CHAdeMO": "CHADEMO",
     }
