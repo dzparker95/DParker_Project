@@ -1,10 +1,12 @@
-# EV Charging Station Locator
+# ChargeScout: EV Charging Station Finder
 
-An interactive web application that helps electric vehicle (EV) drivers find nearby charging stations. Users can search by address, city, or landmark, view charging stations on a map, and filter results based on distance, connector type, charging speed, price, and availability.
+**Find your next charge with confidence.**
+
+ChargeScout is an interactive web application that helps electric vehicle (EV) drivers find nearby charging stations. Users can search by address, city, or landmark, view charging stations on an interactive map, and filter results based on distance, connector type, charging speed, price, and availability.
 
 ## Version 2
 
-Version 2 upgrades the original command-line application into a web-based interface using **Streamlit**. The application also adds address-based searching through geocoding, allowing users to enter a familiar location instead of manually entering latitude and longitude coordinates.
+Version 2 upgrades the original command-line application into a web-based interface using **Streamlit**. It also introduces address-based searching through geocoding, allowing users to enter a familiar location instead of manually entering latitude and longitude coordinates.
 
 ## Features
 
@@ -133,19 +135,19 @@ Some fields may display **Unknown** when the source data does not provide that i
 
 The initial application screen provides the address search field and search filters.
 
-![EV Charging Station Locator search screen](docs/screenshots/search-screen.png)
+![ChargeScout search screen](docs/screenshots/search-screen.png)
 
 ### Search Results
 
 After a successful search, the application displays the number of results, station map, and matching station list.
 
-![EV Charging Station Locator search results](docs/screenshots/search-results.png)
+![ChargeScout search results](docs/screenshots/search-results.png)
 
 ### Station Details
 
 Expanding a station displays additional information about that charging location.
 
-![EV Charging Station Locator station details](docs/screenshots/station-details.png)
+![ChargeScout station details](docs/screenshots/station-details.png)
 
 
 ## Troubleshooting
@@ -208,7 +210,7 @@ Additional development issues and testing notes are documented in `bugs.md`.
 ## Project Structure
 
 ```text
-EV Charging Station Locator/
+ChargeScout/
 ├── app.py
 ├── geocoding.py
 ├── README.md

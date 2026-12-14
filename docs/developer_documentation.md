@@ -1,9 +1,9 @@
 # Developer Documentation
-## EV Charging Station Locator — Version 2
+## ChargeScout: EV Charging Station Finder — Version 2
 
 ## 1. Project Overview
 
-The EV Charging Station Locator is a Python-based web application that helps electric vehicle (EV) drivers find nearby charging stations. Version 2 replaces the original command-line interface with an interactive web interface built using Streamlit.
+**ChargeScout** is a Python-based web application that helps electric vehicle (EV) drivers find nearby charging stations. Version 2 replaces the original command-line interface with an interactive web interface built using Streamlit.
 
 Users can enter an address, city, or landmark to search for nearby charging stations. The application converts the entered location into geographic coordinates, retrieves station information from the ArcGIS Alternative Fueling Stations Feature Service, and displays matching results on a map and in expandable station details.
 

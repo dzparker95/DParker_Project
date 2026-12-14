@@ -337,15 +337,18 @@ def main():
     from geocoding import geocode_address
 
     st.set_page_config(
-        page_title="EV Charging Station Locator",
-        page_icon="🔌",
-        layout="wide",
-    )
+    page_title="ChargeScout | EV Charging Station Finder",
+    page_icon="⚡",
+    layout="wide",
+)
 
-    st.title("🔌 EV Charging Station Locator")
+    st.title("⚡ ChargeScout")
+    st.subheader("EV Charging Station Finder")
+
     st.write(
-        "Find electric vehicle charging stations near an address, "
-        "city, or landmark."
+        "Find nearby electric vehicle charging stations, "
+        "compare charging options, and explore locations "
+        "based on your preferences."
     )
 
     st.subheader("Where are you looking for charging stations?")
