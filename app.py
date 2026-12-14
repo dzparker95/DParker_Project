@@ -1,4 +1,4 @@
-"""Version 2 Streamlit application for the Electric Vehicle Charging Station Locator.
+"""Version 2 Streamlit application for ChargeScout: EV Charging Station Finder.
 
 The program uses the ArcGIS Alternative Fueling Stations Feature Service
 as its live data source. If the live service cannot be reached, it falls
@@ -332,7 +332,7 @@ def format_price(value):
 
 
 def main():
-    """Run the Streamlit EV charging station locator."""
+    """Run the ChargeScout EV charging station finder."""
     import streamlit as st
     from geocoding import geocode_address
 
